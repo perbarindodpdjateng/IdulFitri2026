@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengumuman Libur Idul Fitri - PERBARINDO</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Inter:wght@400;500;600&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #e8eaf0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 16px;
+        }
+        
+        .card {
+            background: #fff;
+            width: 380px;
+            height: 380px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid #d4af37;
+        }
+        
+        /* Header */
+        .header {
+            background: #1a5f3f;
+            padding: 12px;
+            text-align: center;
+            border-bottom: 2px solid #d4af37;
+        }
+        
+        .header-icon {
+            font-size: 20px;
+            margin-bottom: 4px;
+        }
+        
+        .header h1 {
+            color: #fff;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+        
+        .header p {
+            color: #d4af37;
+            font-size: 10px;
+            margin-top: 2px;
+            font-family: 'Amiri', serif;
+        }
+        
+        /* Body */
+        .body {
+            flex: 1;
+            padding: 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        
+        /* Greeting */
+        .greeting {
+            text-align: center;
+            padding: 8px;
+            background: #f8f9fa;
+            border-radius: 6px;
+            border-top: 1px solid #d4af37;
+            border-bottom: 1px solid #d4af37;
+        }
+        
+        .greeting h2 {
+            font-family: 'Amiri', serif;
+            color: #1a5f3f;
+            font-size: 16px;
+        }
+        
+        .greeting span {
+            color: #666;
+            font-size: 9px;
+            display: block;
+            margin-top: 2px;
+        }
+        
+        /* Schedule */
+        .schedule {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+        }
+        
+        .schedule-item {
+            background: #f8f9fa;
+            padding: 10px;
+            border-radius: 6px;
+            text-align: center;
+            border: 1px solid #e0e0e0;
+        }
+        
+        .schedule-item:last-child {
+            background: #f0f7f4;
+            border-color: #1a5f3f;
+        }
+        
+        .label {
+            font-size: 8px;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 4px;
+        }
+        
+        .date {
+            font-size: 12px;
+            font-weight: 700;
+            color: #1a5f3f;
+        }
+        
+        .day {
+            font-size: 9px;
+            color: #888;
+            margin-top: 2px;
+        }
+        
+        /* Notice */
+        .notice {
+            background: #fffbeb;
+            border-left: 2px solid #d4af37;
+            padding: 8px 10px;
+            border-radius: 0 4px 4px 0;
+        }
+        
+        .notice p {
+            font-size: 9px;
+            color: #555;
+            line-height: 1.4;
+        }
+        
+        .notice strong {
+            color: #1a5f3f;
+        }
+        
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding-top: 8px;
+            border-top: 1px solid #eee;
+        }
+        
+        .footer p {
+            font-size: 9px;
+            color: #666;
+            font-style: italic;
+        }
+        
+        .company {
+            font-size: 8px;
+            color: #1a5f3f;
+            font-weight: 600;
+            margin-top: 4px;
+        }
+        
+        /* Ornament */
+        .ornament {
+            text-align: center;
+            color: #d4af37;
+            font-size: 10px;
+            letter-spacing: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="header">
+            <div class="header-icon">🌙</div>
+            <h1>PENGUMUMAN LIBUR IDUL FITRI</h1>
+            <p>1447 H / 2026 M</p>
+        </div>
+        
+        <div class="body">
+            <div class="greeting">
+                <h2>تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ</h2>
+                <span>Taqabbalallahu minna wa minkum</span>
+                <span style="color: #1a5f3f; margin-top: 4px;">Mohon maaf lahir dan batin</span>
+            </div>
+            
+            <div class="schedule">
+                <div class="schedule-item">
+                    <div class="label">Mulai Libur</div>
+                    <div class="date">18 Maret 2026</div>
+                    <div class="day">Rabu</div>
+                </div>
+                <div class="schedule-item">
+                    <div class="label">Masuk Kerja</div>
+                    <div class="date">25 Maret 2026</div>
+                    <div class="day">Rabu</div>
+                </div>
+            </div>
+            
+            <div class="notice">
+                <p><strong>Info:</strong> Selama libur kantor tutup. Hubungi No WA Hotline untuk darurat : +62 821-3876-9619. Operasional normal kembali sesuai jadwal.</p>
+            </div>
+            
+            <div class="ornament">❋ ❋ ❋</div>
+            
+            <div class="footer">
+                <p>Semoga Allah menerima amal ibadah kita</p>
+                <div class="company">PERBARINDO DPD JATENG<br>YAYASAN PERBARINDO SEJAHTERA</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
